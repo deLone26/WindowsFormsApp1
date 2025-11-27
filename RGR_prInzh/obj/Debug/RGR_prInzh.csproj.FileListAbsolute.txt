@@ -1,0 +1,10 @@
+C:\Users\Daniil\Desktop\4\RGR_prInzh\RGR_prInzh\RGR_prInzh\obj\Debug\RGR_prInzh.csproj.AssemblyReference.cache
+C:\Users\Daniil\Desktop\4\RGR_prInzh\RGR_prInzh\RGR_prInzh\obj\Debug\RGR_prInzh.Form1.resources
+C:\Users\Daniil\Desktop\4\RGR_prInzh\RGR_prInzh\RGR_prInzh\obj\Debug\RGR_prInzh.Properties.Resources.resources
+C:\Users\Daniil\Desktop\4\RGR_prInzh\RGR_prInzh\RGR_prInzh\obj\Debug\RGR_prInzh.csproj.GenerateResource.cache
+C:\Users\Daniil\Desktop\4\RGR_prInzh\RGR_prInzh\RGR_prInzh\obj\Debug\RGR_prInzh.csproj.CoreCompileInputs.cache
+C:\Users\Daniil\Desktop\4\RGR_prInzh\RGR_prInzh\RGR_prInzh\bin\Debug\RGR_prInzh.exe.config
+C:\Users\Daniil\Desktop\4\RGR_prInzh\RGR_prInzh\RGR_prInzh\bin\Debug\RGR_prInzh.exe
+C:\Users\Daniil\Desktop\4\RGR_prInzh\RGR_prInzh\RGR_prInzh\bin\Debug\RGR_prInzh.pdb
+C:\Users\Daniil\Desktop\4\RGR_prInzh\RGR_prInzh\RGR_prInzh\obj\Debug\RGR_prInzh.exe
+C:\Users\Daniil\Desktop\4\RGR_prInzh\RGR_prInzh\RGR_prInzh\obj\Debug\RGR_prInzh.pdb
